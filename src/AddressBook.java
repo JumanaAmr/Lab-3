@@ -17,6 +17,14 @@ public class AddressBook {
         buddies.remove(buddy);
     }
 
+    // New method for testing in a branch
+    public BuddyInfo getFirstBuddy() {
+        if (buddies.isEmpty()) {
+            return null;
+        }
+        return buddies.get(0);
+    }
+
     public static void main(String[] args) {
         System.out.println("Address Book");
 
